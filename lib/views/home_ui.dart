@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_speed_ui_app/views/A01Page_ui.dart';
 import 'package:flutter_speed_ui_app/views/B01Page_ui.dart';
 import 'package:flutter_speed_ui_app/views/C01Page_ui.dart';
+import 'package:flutter_speed_ui_app/views/D01Page_ui.dart';
+import 'package:flutter_speed_ui_app/views/E01Page_ui.dart';
 class HomeUi extends StatefulWidget {
   const HomeUi({super.key});
 
@@ -134,7 +136,7 @@ class _HomeUiState extends State<HomeUi> {
                       Navigator.push(
                         context,
                         MaterialPageRoute(
-                          builder: (context) => const C01pageUi(),
+                          builder: (context) => const D01pageUi(),
                         ),
                       );
                     },
@@ -165,7 +167,7 @@ class _HomeUiState extends State<HomeUi> {
                       Navigator.push(
                         context,
                         MaterialPageRoute(
-                          builder: (context) => const C01pageUi(),
+                          builder: (context) => const E01pageUi(),
                         ),
                       );
                     },
@@ -174,7 +176,7 @@ class _HomeUiState extends State<HomeUi> {
                       shape: RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(10),
                       ),
-                       backgroundColor: Color(0XFFF69515)
+                       backgroundColor: Color(0XFF35C2C1)
                     ),
                     child: const Text(
                       'Go to E Page',
