@@ -132,7 +132,7 @@ class _E03PageUiState extends State<E03PageUi> {
                 ),
               ),
             ),
-            const SizedBox(height: 20),
+            SizedBox(height: 20),
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 24),
               child: Column(
