@@ -176,7 +176,7 @@ class _HomeUiState extends State<HomeUi> {
                       shape: RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(10),
                       ),
-                       backgroundColor: Color(0XFF35C2C1)
+                       backgroundColor: Color(0XFFF69515)
                     ),
                     child: const Text(
                       'Go to E Page',
